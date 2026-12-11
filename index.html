@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma de Trabajadores del CNIO · CGT</title>
+  <meta name="description" content="Plataforma de Trabajadores del CNIO - CGT. Candidatura a las elecciones al comité de empresa del CNIO.">
+  <link rel="icon" type="image/png" href="logo_round.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand">
+        <img src="logo_round.png" alt="" width="44" height="44">
+        <span>Plataforma de Trabajadores<br><strong>del CNIO · CGT</strong></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="#presentacion">Presentación</a>
+        <a href="#programa">Programa</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Ciencia hecha por personas.<br><span class="accent">Derechos para todas.</span></h1>
+          <p class="lead">Somos la Plataforma de Trabajadores del CNIO, la candidatura de CGT formada por compañeras y compañeros de laboratorios, servicios y unidades del centro.</p>
+          <div class="hero-actions">
+            <a href="#programa" class="btn btn-primary">Ver el programa</a>
+            <a href="#presentacion" class="btn btn-ghost">Quiénes somos</a>
+          </div>
+        </div>
+        <div class="hero-logo">
+          <img src="logo_round.png" alt="Logo de la Plataforma de Trabajadores del CNIO - CGT">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESENTACIÓN -->
+    <section id="presentacion" class="section">
+      <div class="container narrow">
+        <p class="section-tag">01 · Presentación</p>
+        <div class="md-content" data-md="content/presentacion.md">
+          <p class="loading">Cargando…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMA -->
+    <section id="programa" class="section section-tinted">
+      <div class="container">
+        <p class="section-tag">02 · Programa</p>
+        <div class="md-content program" data-md="content/programa.md" data-cards="true">
+          <p class="loading">Cargando…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-dark">
+      <div class="container">
+        <p class="section-tag">03 · Contacto</p>
+        <h2>Hablemos</h2>
+        <p class="lead">¿Tienes dudas, propuestas o quieres sumarte? Escríbenos o pásate a vernos.</p>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:plataforma.trabajadores@cnio.es">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Correo</h3>
+            <p>plataforma.trabajadores@cnio.es</p>
+          </a>
+
+          <div class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <h3>Dónde encontrarnos</h3>
+            <p>CNIO · C/ Melchor Fernández Almagro, 3<br>28029 Madrid</p>
+          </div>
+
+          <a class="contact-card" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.1A8.5 8.5 0 1 1 21 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Canal / grupo</h3>
+            <p>Enlace a Telegram, WhatsApp o redes</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="logo_horizontal.png" alt="Plataforma de Trabajadores del CNIO - CGT" class="footer-logo">
+      <p>Plataforma de Trabajadores del CNIO · CGT</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
