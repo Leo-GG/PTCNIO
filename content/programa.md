@@ -1,9 +1,6 @@
-# Nuestro programa
+# Nuestro programa - [DESCARGA EL PROGRAMA COMPLETO AQUÍ](https://raw.githubusercontent.com/Leo-GG/PTCNIO/main/content/Programa_completo.pdf)
 
 Tras la situación prolongada de inestabilidad, incertidumbre y preocupación por el futuro del CNIO, se abre una nueva etapa institucional que requiere de la implicación y participación activa de los trabajadores y las trabajadoras. Hemos decidido dar un paso al frente y conformar una candidatura al Comité de Empresa, dando continuidad al trabajo colectivo impulsado desde la Plataforma de Trabajadores. Defendemos una **candidatura transversal** que lleve representación de las distintas categorías laborales del centro al Comité de Empresa. 
-
-[PROGRAMA COMPLETO](https://raw.githubusercontent.com/Leo-GG/PTCNIO/main/content/Programa_completo.pdf).
-
 Nuestra candidatura propone tres objetivos fundamentales:
 
 ## Un Comité al servicio de la plantilla
